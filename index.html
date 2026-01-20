@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochi Delicias</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <header class="fade-in">
+        <div class="container header-content" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+            <div class="logo" style="display: flex; flex-direction: column; align-items: center;">
+                <img src="mochis-factory-logo.png" alt="Logo Mo-Chis Factory" style="max-width: 350px; width: 100%; height: auto; display: block; margin-bottom: 0.5em;">
+                <h1 style="margin: 0; font-size: 2.5em; text-align: center;">Mo-Chis</h1>
+                <div style="width: 100%; display: flex; justify-content: center;">
+                  <span style="font-size: 1.3em; background: #b71c1c; color: #fff; border-radius: 8px; padding: 0.1em 1.2em; margin-top: 0.1em; letter-spacing: 0.1em; font-weight: bold;">Factory</span>
+                </div>
+                <p class="slogan" style="margin-top: 0.5em;">Tradición japonesa con sabor moderno</p>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn" onclick="scrollToSection('sabores')">Ver sabores</button>
+                <button class="nav-btn" onclick="scrollToSection('precios')">Comprar ahora</button>
+                <button class="nav-btn" onclick="scrollToSection('sobre')">Conócenos</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Sección: ¿Qué es el Mochi? -->
+        <section id="sobre" class="section fade-in">
+            <div class="container sobre-producto">
+                <h2>¿Qué es el Mochi?</h2>
+                <div class="cards-sobre">
+                    <div class="card">
+                        <h3>Origen Japonés</h3>
+                        <p>El mochi es un postre tradicional japonés elaborado a base de arroz glutinoso, reconocido por su textura suave y sus rellenos dulces y cremosos.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Textura Única</h3>
+                        <p>Su masa elástica y suave lo diferencia de otros postres, brindando una experiencia inigualable al paladar.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Ingredientes Especiales</h3>
+                        <p>Utilizamos ingredientes frescos y naturales para lograr el mejor sabor y calidad en cada mochi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sección: Sabores y Variedades -->
+        <section id="sabores" class="section fade-in">
+            <div class="container">
+                <h2>Sabores y Variedades</h2>
+                <div class="sabores-cards">
+                    <div class="sabor-card mochi-chocolate">
+                        <img src="https://helados-estiu.com/wp-content/uploads/2019/11/chocolate-800x667.jpg" alt="Mochi Chocolate">
+                        <h3>Chocolate</h3>
+                        <p>Relleno cremoso de chocolate belga. Presentación individual o caja.</p>
+                        <span class="tag">Relleno: Chocolate</span>
+                    </div>
+                    <div class="sabor-card mochi-fresa">
+                        <img src="https://dailyfoods.cl/wp-content/uploads/2024/07/Mochi-A.jpg" alt="Mochi Fresa">
+                        <h3>Fresa</h3>
+                        <p>Delicada masa con relleno de fresa natural. Presentación individual o caja.</p>
+                        <span class="tag">Relleno: Fresa</span>
+                    </div>
+                    <div class="sabor-card mochi-mango">
+                        <img src="https://www.dreamfoodscaribe.com/wp-content/uploads/2024/06/mochi-de-mango.webp" alt="Mochi Mango">
+                        <h3>Mango</h3>
+                        <p>Exótico y refrescante, relleno de mango maduro. Presentación individual o caja.</p>
+                        <span class="tag">Relleno: Mango</span>
+                    </div>
+                    <div class="sabor-card mochi-matcha">
+                        <img src="https://fullofplants.com/wp-content/uploads/2022/01/vegan-matcha-nama-white-chocolate-mochi-dairy-free-tender-japanese-inspired-dairy-free-2.jpg" alt="Mochi Matcha">
+                        <h3>Matcha</h3>
+                        <p>Tradicional té verde japonés con relleno cremoso. Presentación individual o caja.</p>
+                        <span class="tag">Relleno: Matcha</span>
+                    </div>
+                    <div class="sabor-card mochi-oreo">
+                        <img src="https://www.ramenkitsune.com/cdn/shop/files/mochi-oreo.jpg?v=1745600970&width=1000" alt="Mochi Oreo">
+                        <h3>Oreo</h3>
+                        <p>Masa suave con relleno de galleta y crema. Presentación individual o caja.</p>
+                        <span class="tag">Relleno: Oreo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sección: Ingredientes y Calidad -->
+        <section id="ingredientes" class="section fade-in">
+            <div class="container">
+                <h2>Ingredientes y Calidad</h2>
+                <div class="ingredientes-lista">
+                    <div class="ingrediente-icono">
+                        <span class="icon">✔</span>
+                        <p>Natural</p>
+                    </div>
+                    <div class="ingrediente-icono">
+                        <span class="icon">✔</span>
+                        <p>Sin conservantes</p>
+                    </div>
+                    <div class="ingrediente-icono">
+                        <span class="icon">✔</span>
+                        <p>Bajo en azúcar</p>
+                    </div>
+                </div>
+                <div class="nutricional">
+                    <h3>Información Nutricional (por unidad)</h3>
+                    <ul>
+                        <li>Calorías: 90 kcal</li>
+                        <li>Grasas: 1.5 g</li>
+                        <li>Azúcares: 6 g</li>
+                        <li>Sin gluten</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Sección: Proceso de Producción -->
+        <section id="proceso" class="section fade-in">
+            <div class="container">
+                <h2>Proceso de Producción</h2>
+                <div class="proceso-linea">
+                    <div class="proceso-paso">
+                        <span class="paso-num">1</span>
+                        <h4>Selección de ingredientes</h4>
+                    </div>
+                    <div class="proceso-paso">
+                        <span class="paso-num">2</span>
+                        <h4>Preparación de la masa</h4>
+                    </div>
+                    <div class="proceso-paso">
+                        <span class="paso-num">3</span>
+                        <h4>Elaboración del relleno</h4>
+                    </div>
+                    <div class="proceso-paso">
+                        <span class="paso-num">4</span>
+                        <h4>Moldeado</h4>
+                    </div>
+                    <div class="proceso-paso">
+                        <span class="paso-num">5</span>
+                        <h4>Empaque</h4>
+                    </div>
+                </div>
+                <div class="proceso-extra">
+                    <span>✔ Higiene</span>
+                    <span>✔ Control de calidad</span>
+                    <span>✔ Producción artesanal</span>
+                </div>
+            </div>
+        </section>
+        <!-- Sección: Precios y Presentaciones -->
+        <section id="precios" class="section fade-in">
+            <div class="container">
+                <h2>Precios y Presentaciones</h2>
+                <div class="precios-cards">
+                    <div class="precio-card">
+                        <h3>Mochi individual</h3>
+                        <p>$1.50</p>
+                        <button class="comprar-btn">Comprar</button>
+                    </div>
+                    <div class="precio-card">
+                        <h3>Caja x6</h3>
+                        <p>$8.00</p>
+                        <button class="comprar-btn">Comprar</button>
+                    </div>
+                    <div class="precio-card">
+                        <h3>Combo familiar</h3>
+                        <p>$15.00</p>
+                        <span class="promo">¡Incluye 2 sabores extra!</span>
+                        <button class="comprar-btn">Comprar</button>
+                    </div>
+                </div>
+                <div class="promos">
+                    <h4>Promociones destacadas</h4>
+                    <ul>
+                        <li>Envío gratis en compras mayores a $20</li>
+                        <li>Descuento del 10% en tu primera compra</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mochi Delicias. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
